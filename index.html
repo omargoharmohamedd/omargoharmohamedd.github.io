@@ -6,26 +6,42 @@
 <meta name="description" content="Omar Mohamed — Mechatronics and IoT Engineer">
 <title>Omar Mohamed | Mechatronics & IoT Engineer</title>
 <style>
-:root{--bg:#09090b;--panel:#141418;--panel2:#1b1b21;--text:#f4f4f5;--muted:#a1a1aa;--red:#ff2948;--line:#2b2b33}
+:root{--bg:#09090b;--panel:#141418;--panel2:#1b1b21;--text:#f4f4f5;--muted:#a1a1aa;--red:#7A0F1E;--hero-headline:#B7172D;--hero-label:#E52B45;--below-headline:#8E1020;--below-label:#A81527;--chip-text:#d4d4d8;--line:#2b2b33}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.65}
 a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
 header{position:sticky;top:0;z-index:10;background:#09090beF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:850;letter-spacing:.5px}.logo span{color:var(--red)}.links{display:flex;gap:24px;color:var(--muted);font-size:14px}.links a:hover{color:var(--red)}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:850;letter-spacing:.5px}.logo span{color:var(--hero-label)}.links{display:flex;gap:24px;color:var(--muted);font-size:14px}.links a:hover{color:var(--hero-label)}
 .hero{padding:105px 0 85px;min-height:540px;display:flex;align-items:center;background:radial-gradient(ellipse at 85% 20%,#64132344,transparent 45%)}
-.eyebrow{color:var(--red);font-weight:750;letter-spacing:2px;text-transform:uppercase;font-size:12px}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.05;letter-spacing:-2.5px;margin:18px 0}.hero h1 span{color:var(--red)}
+.eyebrow{color:var(--below-label);font-weight:750;letter-spacing:2px;text-transform:uppercase;font-size:12px}.hero .eyebrow{color:var(--hero-label)}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;letter-spacing:-2.5px;margin:18px 0}.hero h1 span{color:var(--hero-headline)}
 .lead{max-width:700px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.btn{padding:11px 19px;border-radius:8px;border:1px solid var(--line);font-weight:700}.btn.primary{background:var(--red);border-color:var(--red);color:white}.btn:hover{transform:translateY(-2px)}
+.btn{padding:11px 19px;border-radius:8px;border:1px solid var(--line);font-weight:700}.btn.primary{background:var(--panel2);border-color:var(--below-label);color:var(--text)}.hero .btn.primary{background:var(--red);border-color:var(--red);color:white}.btn:hover{transform:translateY(-2px);border-color:var(--hero-label)}
 section{padding:72px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:28px}h2{font-size:30px;margin:0 0 7px}.sub{color:var(--muted);margin:0}
-.about{max-width:850px;color:#d4d4d8}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-.skill,.project{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:22px}.skill h3,.project h3{margin:0 0 9px}.skill h3{color:var(--red);font-size:16px}.skill p,.project p,.project li{color:var(--muted);font-size:14px}
-.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{display:flex;flex-direction:column;gap:10px}.project h3{font-size:20px}.project ul{padding-left:19px;margin:0}.tag{display:inline-block;color:var(--red);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
-.visual{height:150px;border-radius:9px;border:1px solid #39303a;background:linear-gradient(135deg,#241019,#111116 65%);display:flex;flex-direction:column;justify-content:center;padding:20px;overflow:hidden}
-.visual b{font-size:22px;color:#fff}.visual span{font-size:12px;color:#ff8b9b}.visual small{color:#aaa;margin-top:9px}
+.about{max-width:850px;color:#d4d4d8}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}
+.skill,.project{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:22px}.skill h3,.project h3{margin:0 0 9px}.skill h3{color:var(--text);font-size:16px}.skill p,.project p,.project li{color:var(--muted);font-size:14px}
+.skill-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.skill-tags span{display:inline-block;padding:4px 8px;border-radius:999px;background:var(--panel2);border:1px solid var(--below-label);color:var(--chip-text);font-size:12px;line-height:1.4}.skill-tags span:hover{border-color:var(--hero-label)}.skill-note{font-size:12px!important;line-height:1.5;margin:10px 0 0;color:var(--muted)!important}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{display:flex;flex-direction:column;gap:10px}.project h3{display:block;min-width:0;padding:10px 12px;margin:0;border:1px solid var(--below-label);border-radius:10px;background:var(--panel2);color:var(--text);font-size:20px;line-height:1.28;overflow-wrap:anywhere}.project ul{padding-left:19px;margin:0}.tag{display:inline-block;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.visual{height:150px;border-radius:9px;border:1px solid #39303a;background:linear-gradient(135deg,#1b1b21,#111116 65%);display:flex;flex-direction:column;justify-content:center;padding:20px;overflow:hidden}
+.visual b{font-size:22px;color:#fff}.visual span{font-size:12px;color:var(--muted)}.visual small{color:#aaa;margin-top:9px}
 .tech{font-size:12px;color:#d4d4d8;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
 .contact{background:var(--panel);border:1px solid var(--line);padding:26px;border-radius:14px}.contact p{color:var(--muted)}
 footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
 @media(max-width:720px){.links{gap:12px;font-size:12px}.hero{padding:75px 0}.grid,.projects{grid-template-columns:1fr}h1{letter-spacing:-1.5px}.links a:nth-child(2){display:none}}
+
+.project-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:2px;width:100%}
+.project-gallery img{display:block;max-width:100%;width:100%;height:auto}
+
+
+.full-gallery{grid-template-columns:minmax(0,1fr);width:100%;gap:10px}
+.full-gallery img{display:block;width:100%;max-width:100%;height:auto;object-fit:contain;border-radius:9px}
+
+
+.project-link{display:inline-block;color:var(--muted);font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}.project-link:hover{color:var(--hero-label)}
+
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.project-column{display:flex;flex-direction:column;gap:18px;min-width:0}
+@media(max-width:720px){.projects{display:grid;grid-template-columns:1fr;align-items:start}.project-column{display:contents}}
+
 </style>
 </head>
 <body>
@@ -41,35 +57,78 @@ footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var
 <p class="about">Mechatronics and Robotics Engineering graduate from Mansoura University, Egypt. My interests focus on IoT systems, embedded development, robotics, digital twins and the integration of hardware with cloud-connected applications. I enjoy building end-to-end prototypes that connect physical devices to useful monitoring and control interfaces.</p></div></section>
 <section id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">Technical toolkit</div><h2>Skills</h2><p class="sub">Technologies and engineering areas I work with.</p></div>
 <div class="grid">
-<div class="skill"><h3>Embedded Systems</h3><p>ESP32 · Arduino · Raspberry Pi · C/C++ · Microcontroller programming</p></div>
-<div class="skill"><h3>IoT &amp; Communication</h3><p>MQTT · MQTT over TLS · HTTP · Wi-Fi · EMQX · Mosquitto</p></div>
-<div class="skill"><h3>Cloud &amp; Backend</h3><p>PHP · Laravel · REST APIs · MySQL · JSON · Cloud hosting · Web dashboards</p></div>
-<div class="skill"><h3>AI, Data &amp; Digital Twins</h3><p>Python · Pandas · NumPy · Scikit-learn · Linear Regression · Random Forest · Virtual Sensors</p></div>
-<div class="skill"><h3>Automation &amp; Monitoring</h3><p>Node-RED · Blynk · Docker · Real-time monitoring · Device control</p></div>
-<div class="skill"><h3>Robotics &amp; Integration</h3><p>Robotic systems · Motors &amp; actuators · Sensor integration · Multi-microcontroller systems</p></div>
-<div class="skill"><h3>LLM &amp; Mobile Development</h3><p>Kotlin · C++ · Android NDK · llama.cpp · Local LLM integration</p></div>
-<div class="skill"><h3>Engineering &amp; Development Tools</h3><p>Arduino IDE · Android Studio · Visual Studio Code · SolidWorks · AutoCAD · CMake</p></div>
+<article class="skill"><h3>Microcontrollers &amp; Hardware</h3><div class="skill-tags"><span>ESP32</span><span>ESP32 DevKit V1</span><span>Microcontrollers</span><span>OBU</span><span>Embedded Systems</span></div></article>
+<article class="skill"><h3>IoT &amp; Communication Protocols</h3><div class="skill-tags"><span>IoT</span><span>AIoT</span><span>MQTT</span><span>MQTT over TLS</span><span>HTTP</span><span>REST API</span><span>Wi-Fi</span><span>JSON</span></div></article>
+<article class="skill"><h3>Cloud &amp; Backend</h3><div class="skill-tags"><span>EMQX</span><span>EMQX Cloud</span><span>Eclipse Mosquitto</span><span>Laravel</span><span>MySQL</span><span>Google Firebase</span><span>Cloud Integration</span><span>Backend Development</span><span>Web Dashboard</span></div></article>
+<article class="skill"><h3>Data Science &amp; Machine Learning</h3><div class="skill-tags"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Scikit-learn</span><span>Linear Regression</span><span>Random Forest</span><span>Virtual Sensors</span><span>MAE</span><span>MSE</span><span>R²</span><span>Data Processing</span><span>Data Visualization</span></div></article>
+<article class="skill"><h3>Digital Twin &amp; Automation</h3><div class="skill-tags"><span>Agriculture Digital Twin</span><span>Node-RED</span><span>Docker</span><span>Smart Irrigation</span><span>Real-Time Monitoring</span><span>Data Simulation</span></div><p class="skill-note">Agriculture Digital Twin is a prototype using simulated data.</p></article>
+<article class="skill"><h3>Android &amp; Local AI</h3><div class="skill-tags"><span>Android Development</span><span>Android NDK</span><span>JNI</span><span>CMake</span><span>Gradle</span><span>llama.cpp</span><span>GGUF</span><span>Local LLM Integration</span><span>On-Device AI</span><span>Llama 3.2 1B Instruct</span><span>Kotlin</span><span>Flutter</span></div></article>
+<article class="skill"><h3>Tools &amp; Development Environment</h3><div class="skill-tags"><span>Arduino IDE</span><span>PlatformIO</span><span>Visual Studio Code</span><span>Android Studio</span><span>Ollama</span><span>Postman</span><span>Wireshark</span><span>XAMPP</span><span>Apache</span></div></article>
+<article class="skill"><h3>Monitoring &amp; Integrations</h3><div class="skill-tags"><span>InfluxDB</span><span>ThingsBoard</span><span>Grafana</span><span>Blynk</span><span>Node-RED Dashboard</span><span>Telegram Bot API</span></div></article>
 </div></div></section>
 <section id="projects"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p class="sub">Engineering prototypes, robotics and connected systems.</p></div>
 <div class="projects">
-<article class="project"><div class="visual"><span>GRADUATION PROJECT</span><b>Agriculture + Firefighting</b><small>Multi-controller robotic system</small></div><span class="tag">IoT · Robotics</span><h3>Agriculture and Firefighting Robotic System</h3><p>A multi-part agricultural and firefighting system integrating sensors, microcontrollers, a mobile robot, drone, robotic arm and monitoring dashboard.</p><ul><li>Sensor acquisition and communication across multiple controllers.</li><li>Dashboard for live readings, monitoring and control.</li><li>Fire alerts and automated responses based on sensor conditions.</li></ul><div class="tech">ESP32 · Sensors · MQTT/Protocols · Robotics · Dashboard</div></article>
-<article class="project"><div class="visual"><span>ROBOTICS</span><b>Red Robot</b><small>Firefighting and farming vehicle</small></div><span class="tag">Robotics · Embedded</span><h3>Red Robot: Firefighting and Farming Vehicle</h3><p>A mobile robotic platform concept combining firefighting and agricultural support functions.</p><div class="tech">Robotics · Motors · Sensors · Embedded Systems</div></article>
-<article class="project"><div class="visual"><span>SMART MOBILITY</span><b>Green Corridor</b><small>Connected traffic concept</small></div><span class="tag">Automation · IoT</span><h3>Green Corridor: Smart Traffic System</h3><p>A smart traffic system concept focused on connected sensing and improving traffic flow through automated monitoring.</p><div class="tech">Sensors · Microcontrollers · Automation</div></article>
-<article class="project"><div class="visual"><span>ROBOTIC MANIPULATION</span><b>6 Degrees of Freedom</b><small>Multi-servo robotic arm</small></div><span class="tag">Robotics</span><h3>6-DOF Robotic Arm</h3><p>A six-degree-of-freedom robotic arm designed around coordinated servo actuation and mechanical movement.</p><div class="tech">Servos · Mechanical Design · Control</div></article>
-<article class="project"><div class="visual"><span>BIOMETRIC SENSING</span><b>GSR + Pulse</b><small>Monitoring station</small></div><span class="tag">Sensors · Embedded</span><h3>GSR and Pulse Monitoring Station</h3><p>An embedded sensing station combining galvanic skin response and pulse measurements for basic physiological signal monitoring.</p><div class="tech">Sensors · Microcontrollers · Data Acquisition</div></article>
-<article class="project"><div class="visual"><span>SMART AGRICULTURE</span><b>Smart Greenhouse</b><small>Monitoring + irrigation</small></div><span class="tag">IoT · Automation</span><h3>Smart Greenhouse</h3><p>An IoT greenhouse concept for environmental monitoring and irrigation control, including automatic and manual pump operation.</p><div class="tech">IoT · Sensors · Relay Control · Dashboard</div></article>
-<article class="project"><div class="visual"><span>ROBOTICS</span><b>Firefighting Robot</b><small>Mobile fire response</small></div><span class="tag">Robotics · Embedded</span><h3>Firefighting Robot</h3><p>A mobile robot prototype focused on detecting fire-related conditions and supporting a controlled response mechanism.</p><div class="tech">Microcontrollers · Sensors · Motors · Actuators</div></article>
-<article class="project"><div class="visual"><span>COMPETITION ROBOT</span><b>Sumo Spider</b><small>Autonomous robot</small></div><span class="tag">Robotics</span><h3>Sumo Robot "Spider"</h3><p>An autonomous sumo robot prototype designed for opponent detection, movement and pushing strategy.</p><div class="tech">Embedded C/C++ · Sensors · Motors</div></article>
-<article class="project"><div class="visual"><span>ROBOTICS</span><b>Flash Robot</b><small>Mobile robot project</small></div><span class="tag">Robotics</span><h3>Flash Robot</h3><p>A robotics project demonstrating embedded control and integration of electronic components with a mobile platform.</p><div class="tech">Microcontrollers · Electronics · Robotics</div></article>
-<article class="project"><div class="visual"><span>CONNECTED DEVICES</span><b>Omar IoT Cloud</b><small>ESP32 to cloud dashboard</small></div><span class="tag">IoT · Cloud · Web</span><h3>Omar IoT Cloud</h3><p>An end-to-end IoT platform connecting ESP32 devices to a cloud MQTT broker and a web dashboard for remote monitoring and control.</p><ul><li>MQTT over TLS with EMQX Cloud and HTTP integration.</li><li>PHP/Laravel backend, REST APIs, MySQL and JSON data exchange.</li><li>Dashboard for telemetry visualization and device interaction.</li></ul><div class="tech">ESP32 · MQTT/TLS · EMQX · HTTP · PHP · Laravel · MySQL</div></article>
-<article class="project"><div class="visual"><span>AIoT PROTOTYPE</span><b>Agriculture Digital Twin</b><small>Virtual sensing + smart irrigation</small></div><span class="tag">AIoT · Digital Twin</span><h3>Agriculture Digital Twin</h3><p>A prototype exploring virtual sensing and smart irrigation through a data-driven agriculture digital twin.</p><ul><li>Python workflow using Pandas, NumPy and Matplotlib.</li><li>Linear Regression and Random Forest evaluated with MAE, MSE and R².</li><li>ESP32 MQTT publishing connected to Mosquitto and Node-RED using Docker.</li></ul><div class="tech">Python · Scikit-learn · ESP32 · MQTT · Mosquitto · Node-RED · Docker</div></article>
-<article class="project"><div class="visual"><span>ANDROID · LOCAL AI</span><b>OmarAI</b><small>Native LLM integration prototype</small></div><span class="tag">Android · LLM</span><h3>OmarAI – Local LLM Android App</h3><p>An Android development prototype exploring local language-model integration through a native C++ inference runtime.</p><ul><li>Kotlin application layer connected to C++ through JNI.</li><li>Exploration of llama.cpp and a quantized Llama 3.2 1B model.</li><li>Android NDK, CMake and Gradle native build workflow.</li></ul><div class="tech">Kotlin · C++ · JNI · llama.cpp · Android NDK · CMake</div></article>
-</div>
+<article class="project"><div class="project-gallery full-gallery"><img src="assets/omarai-01-local-assistant.jpg" alt="OmarAI local assistant Android app concept" loading="lazy" width="1080" height="675"><img src="assets/omarai-02-inference-stack.jpg" alt="OmarAI local inference stack diagram" loading="lazy" width="1080" height="675"><img src="assets/omarai-03-prompt-response.jpg" alt="OmarAI prompt-to-response flow diagram" loading="lazy" width="1080" height="675"><img src="assets/omarai-04-tech-stack.jpg" alt="OmarAI prototype tech stack diagram" loading="lazy" width="1080" height="675"></div><span class="tag">Android · LLM</span><h3>OmarAI – Local LLM Android App</h3><p>An Android development prototype exploring local language-model integration through a native C++ inference runtime.</p><ul><li>Kotlin application layer connected to C++ through JNI.</li><li>Exploration of llama.cpp with Llama 3.2 1B and quantized IBM Granite 4.2 3B.</li><li>Android NDK, CMake and Gradle native build workflow.</li></ul><div class="tech">Kotlin · C++ · JNI · llama.cpp · Android NDK · CMake</div></article>
+<article class="project"><div class="project-gallery full-gallery"><img src="assets/agriculture-digital-twin.jpg" alt="Agriculture Digital Twin concept diagram" loading="lazy" width="1080" height="675"></div><span class="tag">AIoT · Digital Twin</span><h3>Agriculture Digital Twin</h3><p>A prototype exploring virtual sensing and smart irrigation through a data-driven agriculture digital twin.</p><ul><li>Python workflow using Pandas, NumPy and Matplotlib.</li><li>Linear Regression and Random Forest evaluated with MAE, MSE and R².</li><li>ESP32 MQTT publishing connected to Mosquitto and Node-RED using Docker.</li></ul><div class="tech">Python · Scikit-learn · ESP32 · MQTT · Mosquitto · Node-RED · Docker</div></article>
+<article class="project"><div class="project-gallery full-gallery"><img src="assets/omar-iot-cloud.jpg" alt="Omar IoT Cloud sensors-to-app concept diagram" loading="lazy" width="1080" height="675"></div><span class="tag">IoT · Cloud · Web</span><h3>Omar IoT Cloud</h3><p>An end-to-end IoT platform connecting ESP32 devices to a cloud MQTT broker and a web dashboard for remote monitoring and control.</p><ul><li>MQTT over TLS with EMQX Cloud and HTTP integration.</li><li>PHP/Laravel backend, REST APIs, MySQL and JSON data exchange.</li><li>Dashboard for telemetry visualization and device interaction.</li></ul><div class="tech">ESP32 · MQTT/TLS · EMQX · HTTP · PHP · Laravel · MySQL</div></article>
+<article class="project"><div class="project-gallery"><img src="assets/02-red-robot-assembly.jpg" alt="Assembly model of the red robotic vehicle with water tank, electronics box and robotic arm" loading="lazy" width="830" height="640"><img src="assets/03-red-robot-control-panel-light-text.jpg" alt="Full robot control panel: sensor data, servo, pump and movement controls" loading="lazy" width="1100" height="515"></div><span class="tag">Robotics · Embedded</span><h3>Red Robot: Firefighting and Farming Vehicle</h3><p>A mobile robotic platform concept combining firefighting and agricultural support functions.</p><a class="project-link" href="https://github.com/omargoharmohamedd/Agri-Fire-Robot" target="_blank" rel="noopener noreferrer">Project repository ↗</a><div class="tech">Robotics · Motors · Sensors · Embedded Systems</div></article>
+<article class="project"><div class="project-gallery full-gallery"><img src="assets/15-flash-robot-vehicle.jpg" alt="Blue sheet-metal agricultural robot with large off-road wheels" loading="lazy" width="1061" height="945"><img src="assets/01-drone-frame.jpg" alt="Blue and black quadcopter frame for the combined robot-and-drone project" loading="lazy" width="680" height="510"><img src="assets/16-flash-robot-phone-dashboard.jpg" alt="Phone dashboard for the blue robot project" loading="lazy" width="542" height="1100"></div><span class="tag">IoT · Robotics</span><h3>Agriculture and Firefighting Robotic System</h3><p>A multi-part agricultural and firefighting system integrating sensors, microcontrollers, a mobile robot, drone, robotic arm and monitoring dashboard.</p><ul><li>Sensor acquisition and communication across multiple controllers.</li><li>Dashboard for live readings, monitoring and control.</li><li>Fire alerts and automated responses based on sensor conditions.</li></ul><div class="tech">6× ESP32 · Sensors · HTTP · Robotics · Dashboard</div></article>
+<article class="project"><div class="project-gallery full-gallery"><img src="assets/green-corridor-concept.png" alt="Concept illustration of a smart traffic corridor seen from a car, with cars and traffic lights" loading="lazy" width="1672" height="941"></div><span class="tag">Automation · IoT</span><h3>Green Corridor: Smart Traffic System</h3><p>A smart traffic concept for monitoring road conditions and improving traffic flow.</p><ul><li>Uses connected sensing to monitor corridor conditions.</li><li>Focuses on automated road-condition monitoring.</li><li>Uses automation to support smoother corridor traffic.</li></ul><div class="tech">Tech: Sensors · Microcontrollers · Automation</div></article>
+<article class="project"><div class="project-gallery"><img src="assets/06-arm-cad.jpg" alt="CAD render of a blue six-axis robotic arm with gripper" loading="lazy" width="340" height="310"><img src="assets/07-arm-servo-assembly.jpg" alt="Arm assembly with servo motors" loading="lazy" width="734" height="740"><img src="assets/08-arm-joint-dashboard-light-text.jpg" alt="Arm web dashboard with joint controls" loading="lazy" width="1100" height="524"><img src="assets/09-arm-position-memory-dashboard-light-text.jpg" alt="Arm dashboard position memory, system controls and system information" loading="lazy" width="1100" height="464"></div><span class="tag">Robotics</span><h3>6-DOF Robotic Arm</h3><p>A six-axis robotic arm prototype for controlled, coordinated movement.</p><ul><li>Uses servo motors to drive the arm's joints.</li><li>Combines mechanical structure with multi-axis movement.</li></ul><div class="tech">Tech: Servos · Mechanical Design · Control</div></article>
+<article class="project"><div class="project-gallery full-gallery"><img src="assets/gsr-pulse-dashboard.svg" alt="Illustrative GSR and pulse dashboard with example readings, not from a real session" loading="lazy" width="1080" height="675"></div><span class="tag">Sensors · Embedded</span><h3>GSR and Pulse Monitoring Station</h3><p>An embedded sensing project for viewing GSR and pulse signals.</p><ul><li>Measures skin-conductance changes through galvanic skin response (GSR).</li><li>Senses pulse signals alongside GSR for basic physiological monitoring.</li></ul><div class="tech">Tech: Sensors · Microcontrollers · Data Acquisition</div></article>
+<article class="project"><div class="project-gallery"><img src="assets/10-smart-greenhouse-model.jpg" alt="Wooden greenhouse model with acrylic walls and flowering plants" loading="lazy" width="651" height="1100"></div><span class="tag">IoT · Automation</span><h3>Smart Greenhouse</h3><p>An IoT greenhouse concept for environmental monitoring and irrigation control.</p><ul><li>Combines a greenhouse model with sensor-based monitoring.</li><li>Supports automatic and manual pump operation.</li><li>Brings monitoring and irrigation into one prototype.</li></ul><div class="tech">Tech: IoT · Sensors · Relay Control · Dashboard</div></article>
+<article class="project"><div class="project-gallery"><img src="assets/11-firefighting-robot-front.jpg" alt="Firefighting robot, front view" loading="lazy" width="1100" height="825"><img src="assets/12-firefighting-robot-side-hose.jpg" alt="Firefighting robot, side view with hose" loading="lazy" width="1100" height="825"></div><span class="tag">Robotics · Embedded</span><h3>Firefighting Robot</h3><p>A mobile robot prototype for detecting fire conditions and supporting a controlled response.</p><ul><li>Uses sensors to detect fire-related conditions.</li><li>Combines a mobile wheeled platform with a hose-based fire-response setup.</li></ul><div class="tech">Tech: Microcontrollers · Sensors · Motors · Actuators</div></article>
+<article class="project"><div class="project-gallery"><img src="assets/13-sumo-spider-front.jpg" alt="Red and black wedge-shaped robot with a spider emblem and six wheels" loading="lazy" width="880" height="680"><img src="assets/14-sumo-spider-side.jpg" alt="Side view of the spider robot" loading="lazy" width="1100" height="671"></div><span class="tag">Robotics</span><h3>Sumo Robot "Spider"</h3><p>An autonomous sumo robot designed to detect and push an opponent.</p><ul><li>Uses sensors to find an opponent.</li><li>Combines a low-profile chassis with driven wheels.</li><li>Built around movement and pushing strategy.</li></ul><div class="tech">Tech: Embedded C/C++ · Sensors · Motors</div></article></div>
 <p class="sub" style="margin-top:22px">Also built: a voice-enabled delivery robot and a smart home system.</p>
 <p class="sub" style="margin-top:12px;font-size:12px">Project visuals are illustrative design elements, not actual screenshots of deployed interfaces.</p>
 </div></section>
 <section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact</h2></div><div class="contact"><h3>Let's connect</h3><p>For engineering opportunities, research collaboration and IoT or robotics projects.</p><div class="actions"><a class="btn primary" href="mailto:omargoharmohamed@gmail.com">omargoharmohamed@gmail.com</a><a class="btn" href="https://linkedin.com/in/omar-mohamed-gohar" target="_blank" rel="noreferrer">LinkedIn Profile</a></div></div></div></section>
 </main>
 <footer><div class="wrap">© 2026 Omar Mohamed · Mechatronics and IoT Engineer</div></footer>
+<script>
+(function(){
+ const container=document.querySelector('.projects');
+ if(!container)return;
+ const cards=Array.from(container.querySelectorAll(':scope > article.project'));
+ function arrange(){
+   const desktop=window.matchMedia('(min-width: 721px)').matches;
+   if(!desktop){
+     container.replaceChildren();
+     cards.forEach(card=>container.appendChild(card));
+     return;
+   }
+   const gap=18;
+   const heights=cards.map(card=>card.getBoundingClientRect().height);
+   const columns=[document.createElement('div'),document.createElement('div')];
+   columns.forEach(column=>column.className='project-column');
+   const assigned=[[],[]];
+   const used=[0,0];
+   const fixed=Math.min(5,cards.length);
+   for(let i=0;i<fixed;i++){
+     const target=used[0]<=used[1]?0:1;
+     assigned[target].push(cards[i]);
+     used[target]+=heights[i]+(assigned[target].length>1?gap:0);
+   }
+   const tail=cards.slice(fixed);
+   let bestMask=0,bestDiff=Infinity;
+   for(let mask=0;mask<(1<<tail.length);mask++){
+     const totals=used.slice(),counts=assigned.map(x=>x.length);
+     for(let i=0;i<tail.length;i++){
+       const target=(mask>>i)&1;
+       totals[target]+=heights[fixed+i]+(counts[target]>0?gap:0);
+       counts[target]++;
+     }
+     const diff=Math.abs(totals[0]-totals[1]);
+     if(diff<bestDiff){bestDiff=diff;bestMask=mask;}
+   }
+   for(let i=0;i<tail.length;i++)assigned[(bestMask>>i)&1].push(tail[i]);
+   container.replaceChildren(...columns);
+   assigned.forEach((list,i)=>list.forEach(card=>columns[i].appendChild(card)));
+ }
+ arrange();
+ let resizeTimer;
+ window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(arrange,120)},{passive:true});
+})();
+</script>
 </body>
 </html>
